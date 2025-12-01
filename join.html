@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Join Us</title>
+
+    <style>
+        body {
+            font-family:Poppins, sans-serif;
+            margin:0;
+            background:linear-gradient(135deg, #FBCFE8, #A78BFA);
+            background-size:400% 400%;
+            animation:move 10s infinite;
+        }
+        @keyframes move {
+            0%{background-position:0% 50%;}
+            50%{background-position:100% 50%;}
+            100%{background-position:0% 50%;}
+        }
+
+        header {
+            text-align:center;
+            padding:40px;
+            color:white;
+            text-shadow:1px 1px 3px rgba(0,0,0,0.2);
+        }
+
+        nav {
+            text-align:center;
+            background:rgba(255,255,255,0.3);
+            padding:15px;
+            backdrop-filter:blur(10px);
+        }
+        nav a {
+            margin:0 20px;
+            text-decoration:none;
+            font-weight:bold;
+            color:white;
+        }
+
+        .form-box {
+            width:450px;
+            margin:40px auto;
+            background:white;
+            padding:30px;
+            border-radius:20px;
+            box-shadow:0 5px 20px rgba(0,0,0,0.2);
+        }
+
+        label {
+            font-weight:bold;
+        }
+
+        input, button {
+            width:100%;
+            padding:12px;
+            border-radius:10px;
+            margin-top:10px;
+            border:1px solid #ddd;
+        }
+
+        button {
+            background:#A78BFA;
+            color:white;
+            font-size:16px;
+            border:none;
+        }
+
+    </style>
+
+    <script>
+        function submitForm() {
+            let username = document.getElementById("username").value;
+            alert("Selamat datang " + username + " di komunitas kami!");
+        }
+    </script>
+</head>
+<body>
+
+<header>
+    <h1>Daftar Anggota Baru</h1>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="blog.html">Blog</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="join.html">Join Us</a>
+</nav>
+
+<div class="form-box">
+    <form onsubmit="submitForm(); return false;">
+
+        <label>Username:</label><br>
+        <input type="text" id="username" required>
+
+        <label>Usia:</label><br>
+        <input type="number" id="usia" required>
+
+        <label>Hobi:</label><br>
+        <input type="checkbox" value="Fotografi"> Fotografi<br>
+        <input type="checkbox" value="Gaming"> Gaming<br>
+        <input type="checkbox" value="Crafting"> Crafting<br>
+        <input type="checkbox" value="Olahraga"> Olahraga<br><br>
+
+        <button type="submit">Daftar</button>
+    </form>
+</div>
+
+</body>
+</html>
